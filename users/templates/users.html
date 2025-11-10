@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    {% for user in users %}
+        <div class = "card">
+            <h1>Имя: {{user.username}}</h1>
+            <h3>Пароль: {{user.password}}</h3>
+            <h3>Номер телефона: {{user.phone_number}}</h3>
+            {% if user.user_image %}
+                <img src="{{ user.user_image.url }}" width="200" alt="Картинки нет!">
+            {% endif %}
+
+            <p>Роль {{user.role}}$</p>
+        </div>
+    {% endfor %}
+</body>
+</html>

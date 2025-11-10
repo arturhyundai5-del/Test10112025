@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- <link rel="stylesheet" href=""> -->
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+    {% for product in products %}
+        <div class = "card">
+            <h1>Название: {{product.title}}</h1>
+            <h3>Описание: {{product.description}}</h3>
+            <img src="{{ product.image.url }}" width="200" alt="Картинки нет!">
+            <p>Цена {{product.price}}$</p>
+            осталось на складе {{product.stock_units}}
+        </div>
+    {% endfor %}
+</body>
+</html>

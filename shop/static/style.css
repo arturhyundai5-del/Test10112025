@@ -1,0 +1,19 @@
+body{
+    display: flex;
+    background-color: azure;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 100%;
+}
+.card{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border: 1px solid black;
+    box-shadow: 0px 0px 20px 0px;
+    background-color: aqua;
+    border-radius: 20px;
+    width: 300px;
+}
